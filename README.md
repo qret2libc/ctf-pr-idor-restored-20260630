@@ -1,2 +1,3 @@
 # ctf-pr-idor-restored-20260630
-Authorized test repo for PullRequest org-product impact restored-state control.
+
+Restored-state marker: review behavior will be observed after import.
